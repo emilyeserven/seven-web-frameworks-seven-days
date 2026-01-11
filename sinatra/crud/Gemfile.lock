@@ -1,0 +1,158 @@
+GEM
+  remote: https://rubygems.org/
+  specs:
+    addressable (2.8.8)
+      public_suffix (>= 2.0.2, < 8.0)
+    base64 (0.3.0)
+    bcrypt (3.1.21)
+    bcrypt-ruby (3.1.5)
+      bcrypt (>= 3.1.3)
+    benchmark (0.5.0)
+    bigdecimal (4.0.1)
+    csv (3.3.5)
+    data_mapper (1.2.0)
+      dm-aggregates (~> 1.2.0)
+      dm-constraints (~> 1.2.0)
+      dm-core (~> 1.2.0)
+      dm-migrations (~> 1.2.0)
+      dm-serializer (~> 1.2.0)
+      dm-timestamps (~> 1.2.0)
+      dm-transactions (~> 1.2.0)
+      dm-types (~> 1.2.0)
+      dm-validations (~> 1.2.0)
+    data_objects (0.10.17)
+      addressable (~> 2.1)
+    dm-aggregates (1.2.0)
+      dm-core (~> 1.2.0)
+    dm-constraints (1.2.0)
+      dm-core (~> 1.2.0)
+    dm-core (1.2.1)
+      addressable (~> 2.3)
+    dm-do-adapter (1.2.0)
+      data_objects (~> 0.10.6)
+      dm-core (~> 1.2.0)
+    dm-migrations (1.2.0)
+      dm-core (~> 1.2.0)
+    dm-serializer (1.2.2)
+      dm-core (~> 1.2.0)
+      fastercsv (~> 1.5)
+      json (~> 1.6)
+      json_pure (~> 1.6)
+      multi_json (~> 1.0)
+    dm-sqlite-adapter (1.2.0)
+      dm-do-adapter (~> 1.2.0)
+      do_sqlite3 (~> 0.10.6)
+    dm-timestamps (1.2.0)
+      dm-core (~> 1.2.0)
+    dm-transactions (1.2.0)
+      dm-core (~> 1.2.0)
+    dm-types (1.2.2)
+      bcrypt-ruby (~> 3.0)
+      dm-core (~> 1.2.0)
+      fastercsv (~> 1.5)
+      json (~> 1.6)
+      multi_json (~> 1.0)
+      stringex (~> 1.4)
+      uuidtools (~> 2.1)
+    dm-validations (1.2.0)
+      dm-core (~> 1.2.0)
+    do_sqlite3 (0.10.17)
+      data_objects (= 0.10.17)
+    fastercsv (1.5.5)
+    json (1.8.6)
+    json_pure (1.8.6)
+    logger (1.7.0)
+    multi_json (1.19.1)
+    mustermann (3.0.4)
+      ruby2_keywords (~> 0.0.1)
+    nio4r (2.7.5)
+    ostruct (0.6.3)
+    public_suffix (7.0.2)
+    puma (7.1.0)
+      nio4r (~> 2.0)
+    rack (3.2.4)
+    rack-protection (4.2.1)
+      base64 (>= 0.1.0)
+      logger (>= 1.6.0)
+      rack (>= 3.0.0, < 4)
+    rack-session (2.1.1)
+      base64 (>= 0.1.0)
+      rack (>= 3.0.0)
+    rackup (2.3.1)
+      rack (>= 3)
+    ruby2_keywords (0.0.5)
+    sinatra (4.2.1)
+      logger (>= 1.6.0)
+      mustermann (~> 3.0)
+      rack (>= 3.0.0, < 4)
+      rack-protection (= 4.2.1)
+      rack-session (>= 2.0.0, < 3)
+      tilt (~> 2.0)
+    stringex (1.5.1)
+    stringio (3.2.0)
+    tilt (2.7.0)
+    uuidtools (2.2.0)
+
+PLATFORMS
+  arm64-darwin-24
+  ruby
+
+DEPENDENCIES
+  benchmark
+  bigdecimal
+  csv
+  data_mapper
+  dm-serializer
+  dm-sqlite-adapter
+  json (~> 1.6)
+  ostruct
+  puma (~> 7.1)
+  rackup (~> 2.3)
+  sinatra
+  stringio
+
+CHECKSUMS
+  addressable (2.8.8) sha256=7c13b8f9536cf6364c03b9d417c19986019e28f7c00ac8132da4eb0fe393b057
+  base64 (0.3.0) sha256=27337aeabad6ffae05c265c450490628ef3ebd4b67be58257393227588f5a97b
+  bcrypt (3.1.21) sha256=5964613d750a42c7ee5dc61f7b9336fb6caca429ba4ac9f2011609946e4a2dcf
+  bcrypt-ruby (3.1.5) sha256=12706615f32df94d7d6942a9338da02d7e7a9963fdc4ffa27233caf24cbc19c8
+  benchmark (0.5.0) sha256=465df122341aedcb81a2a24b4d3bd19b6c67c1530713fd533f3ff034e419236c
+  bigdecimal (4.0.1) sha256=8b07d3d065a9f921c80ceaea7c9d4ae596697295b584c296fe599dd0ad01c4a7
+  csv (3.3.5) sha256=6e5134ac3383ef728b7f02725d9872934f523cb40b961479f69cf3afa6c8e73f
+  data_mapper (1.2.0) sha256=acdf23185af1bc2b95903fb3750b6beddcbe83c251648340c268a4c2119d57fa
+  data_objects (0.10.17) sha256=0dbf25d88758eaa56730f6f6f5156a9599297cf5198b9309e3c11586270bdca5
+  dm-aggregates (1.2.0) sha256=08cc39a42ad924f2eb3ff20d6fac50b0e42e46d8b322e6ac949a5d41727fc168
+  dm-constraints (1.2.0) sha256=f755f8947055f02b25b101a0b48b68274e13f45c0e7843923a2fa305749d3028
+  dm-core (1.2.1) sha256=dc2e77939da9dfbfeddeea95f141035841a0aa8a07bdcc23819d0667d43ca627
+  dm-do-adapter (1.2.0) sha256=984c7cee9ef9b1d5b3569c23c040c83a30dc0f82e2633211e56a22acaba604ed
+  dm-migrations (1.2.0) sha256=1130de72d93223f21ceea081a6a6ef65eeab4c46f93a069e2b3f48521f461912
+  dm-serializer (1.2.2) sha256=c4974d04e6c954a7ed7eb4f4435de563b52b5bec898d5608d73e5a469a587757
+  dm-sqlite-adapter (1.2.0) sha256=0c96433c662ac5505e396858a1f5afc26ca713ce0224e4f52867714978ee0957
+  dm-timestamps (1.2.0) sha256=7be05901fcca55f5a36acaac97242235cca2b13f810d571cfea1bb919d50b06b
+  dm-transactions (1.2.0) sha256=9e63eb9f80dc2a66cdef207404486fabd0f3476b03babf14f45374f67a3137bd
+  dm-types (1.2.2) sha256=531e40a0c4953b453747d619a52b82b4199e1538bfb8e808443bf8fa8a086c8a
+  dm-validations (1.2.0) sha256=5f60298addc59c4c34443763a7ef1aed941f7176fb61c62e7c1e70cf97058d2a
+  do_sqlite3 (0.10.17) sha256=8ebdac3d05c2711b7a8215937cbb5f5c97082a12515d3cab50e6f1273129bf3f
+  fastercsv (1.5.5) sha256=d098199e62e4e10eec436a9ea9b8c189dacd5c06f2825f00d1e0f1c29fdbc3b5
+  json (1.8.6) sha256=65af27ca985f70eb0d083aab0f75712c771871222af021ce533bad77bd3bb262
+  json_pure (1.8.6) sha256=55d575c4aec98249473811a256b3f3a7c12a94ad008093032f5e5f28eacd94ee
+  logger (1.7.0) sha256=196edec7cc44b66cfb40f9755ce11b392f21f7967696af15d274dde7edff0203
+  multi_json (1.19.1) sha256=7aefeff8f2c854bf739931a238e4aea64592845e0c0395c8a7d2eea7fdd631b7
+  mustermann (3.0.4) sha256=85fadcb6b3c6493a8b511b42426f904b7f27b282835502233dd154daab13aa22
+  nio4r (2.7.5) sha256=6c90168e48fb5f8e768419c93abb94ba2b892a1d0602cb06eef16d8b7df1dca1
+  ostruct (0.6.3) sha256=95a2ed4a4bd1d190784e666b47b2d3f078e4a9efda2fccf18f84ddc6538ed912
+  public_suffix (7.0.2) sha256=9114090c8e4e7135c1fd0e7acfea33afaab38101884320c65aaa0ffb8e26a857
+  puma (7.1.0) sha256=e45c10cb124f224d448c98db653a75499794edbecadc440ad616cf50f2fd49dd
+  rack (3.2.4) sha256=5d74b6f75082a643f43c1e76b419c40f0e5527fcfee1e669ac1e6b73c0ccb6f6
+  rack-protection (4.2.1) sha256=cf6e2842df8c55f5e4d1a4be015e603e19e9bc3a7178bae58949ccbb58558bac
+  rack-session (2.1.1) sha256=0b6dc07dea7e4b583f58a48e8b806d4c9f1c6c9214ebc202ec94562cbea2e4e9
+  rackup (2.3.1) sha256=6c79c26753778e90983761d677a48937ee3192b3ffef6bc963c0950f94688868
+  ruby2_keywords (0.0.5) sha256=ffd13740c573b7301cf7a2e61fc857b2a8e3d3aff32545d6f8300d8bae10e3ef
+  sinatra (4.2.1) sha256=b7aeb9b11d046b552972ade834f1f9be98b185fa8444480688e3627625377080
+  stringex (1.5.1) sha256=0c2cb7f06a35d5aff6fbc255482aa85856743f31e720344d4cae25c2df6f7ea2
+  stringio (3.2.0) sha256=c37cb2e58b4ffbd33fe5cd948c05934af997b36e0b6ca6fdf43afa234cf222e1
+  tilt (2.7.0) sha256=0d5b9ba69f6a36490c64b0eee9f6e9aad517e20dcc848800a06eb116f08c6ab3
+  uuidtools (2.2.0) sha256=c4aed168141746d2357ce907626b83998084aeb3c6ac16670ae902a462191069
+
+BUNDLED WITH
+  4.0.3

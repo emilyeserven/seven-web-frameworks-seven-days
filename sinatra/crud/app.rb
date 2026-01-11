@@ -1,4 +1,6 @@
 require "sinatra"
+require "stringio"
+Fixnum = Integer unless defined?(Fixnum)
 require "data_mapper"
 require "dm-serializer"
 require_relative "bookmark"
